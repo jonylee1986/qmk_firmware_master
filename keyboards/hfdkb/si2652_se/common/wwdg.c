@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: GPL-2.0-or-later
 #include "wwdg.h"
 void WWDG_Init(void) {
     RCC->APB2ENR |= 0x00000802;

@@ -14,8 +14,6 @@
     "dynamic_keymap": {"layer_count": 8},
     "features": {
         "bootmagic": true,
-        "command": false,
-        "console": false,
         "extrakey": true,
         "mousekey": true,
         "nkro": true,
@@ -56,11 +54,9 @@
         "hue_steps": 16,
         "max_brightness": 180,
         "default": {
-            "val": 135,
-            "speed": 128
+            "val": 135
         },
         "animations": {
-            "solid_color": true,
             "breathing": true,
             "cycle_all": true,
             "cycle_left_right": true,
